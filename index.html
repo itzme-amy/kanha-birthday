@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 18th Birthday, Kanha Jeevesh!</title>
+<style>
+:root{--bg:#09090d;--panel:#151219;--wine:#641d35;--gold:#e7c887;--cream:#fff5e8;--muted:#b9aeb3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#f4dca8 1px,transparent 1px);background-size:53px 53px;z-index:-1}
+nav{position:absolute;top:0;left:0;width:100%;padding:24px 7%;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.brand{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}nav a{color:#d7c9c7;text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;margin-left:22px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:110px 22px 70px;position:relative;background:radial-gradient(ellipse at 50% 55%,#421728 0%,#1b1019 38%,#09090d 72%)}
+.hero:after{content:"";position:absolute;width:min(70vw,620px);height:min(70vw,620px);border:1px solid #d5b87933;border-radius:50%;box-shadow:0 0 90px #a34a6320,inset 0 0 90px #a34a6320}
+.hero-inner{position:relative;z-index:1;max-width:780px}
+.eyebrow{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.38em;text-transform:uppercase}
+h1{font-size:clamp(58px,10vw,118px);font-weight:400;line-height:.92;margin:25px 0 22px;letter-spacing:-.055em}
+h1 span{display:block;color:var(--gold);font-style:italic}
+.subtitle{color:#d8c9cb;font-size:18px;line-height:1.7;max-width:520px;margin:0 auto 34px}
+.btn{border:1px solid var(--gold);background:var(--gold);color:#20131a;padding:15px 25px;border-radius:2px;text-transform:uppercase;letter-spacing:.16em;font:11px Arial,sans-serif;cursor:pointer;transition:.25s}
+.btn:hover{background:transparent;color:var(--gold);transform:translateY(-3px)}
+.scroll{position:absolute;bottom:25px;color:#a99ba1;font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+section{padding:100px 7%;max-width:1200px;margin:auto}
+.section-top{text-align:center;margin-bottom:48px}.section-top .eyebrow{margin-bottom:14px}
+h2{font-size:clamp(35px,5vw,56px);font-weight:400;margin:0}.section-top p{color:var(--muted);font:14px Arial,sans-serif;line-height:1.7}
+.cake-wrap{display:grid;place-items:center;padding:25px 0 10px}
+.cake{position:relative;width:210px;height:160px;margin:35px auto 20px;cursor:pointer}
+.plate{position:absolute;bottom:0;width:240px;height:18px;left:-15px;border-radius:50%;background:linear-gradient(#e8d7bd,#a88b6b);box-shadow:0 10px 30px #000}
+.layer{position:absolute;bottom:15px;left:10px;width:190px;height:80px;border-radius:12px 12px 18px 18px;background:linear-gradient(90deg,#6b243d,#a84d60 48%,#6b243d);box-shadow:inset 0 -10px #4a172b}
+.icing{position:absolute;top:58px;left:10px;width:190px;height:22px;background:#f2d7c5;border-radius:10px 10px 6px 6px}
+.icing:after{content:"";position:absolute;left:25px;top:12px;width:13px;height:20px;border-radius:0 0 9px 9px;background:#f2d7c5;box-shadow:44px 0 #f2d7c5,90px 0 #f2d7c5,130px 0 #f2d7c5}
+.candle{position:absolute;z-index:2;bottom:98px;left:96px;width:18px;height:52px;border-radius:4px;background:repeating-linear-gradient(135deg,#f5dca7 0 6px,#9f3d58 6px 12px)}
+.flame{position:absolute;top:-25px;left:3px;width:13px;height:22px;background:radial-gradient(ellipse at 50% 70%,#fff8bf 0 18%,#ffc24d 40%,#f06a3d 75%);border-radius:50% 50% 50% 0;transform:rotate(45deg);filter:drop-shadow(0 0 9px #ffb347);animation:flicker .7s infinite alternate}
+@keyframes flicker{to{transform:rotate(40deg) scale(.85);opacity:.8}}
+.hint{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-align:center}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.memory{min-height:220px;padding:26px;background:linear-gradient(145deg,#211720,#120f15);border:1px solid #d8b87833;display:flex;flex-direction:column;justify-content:space-between;transition:.3s}
+.memory:hover{transform:translateY(-6px);border-color:#d8b87899}
+.memory .num{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.2em}
+.memory h3{font-size:25px;font-weight:400;margin:35px 0 8px}.memory p{color:var(--muted);font:13px Arial,sans-serif;line-height:1.7;margin:0}
+.letter-box{max-width:760px;margin:auto;text-align:center;background:linear-gradient(145deg,#1e151d,#100e13);border:1px solid #d8b87855;padding:clamp(28px,6vw,65px);position:relative}
+.letter-box:before,.letter-box:after{content:"✦";color:var(--gold);position:absolute;font-size:20px}.letter-box:before{top:18px;left:20px}.letter-box:after{bottom:18px;right:20px}
+.letter{display:none;text-align:left;color:#e7d9d6;font-size:18px;line-height:1.9;margin-top:28px;white-space:pre-line}.letter.show{display:block;animation:fade .7s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:50px 20px 65px;color:#9f9098;font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;border-top:1px solid #ffffff12}
+footer span{color:var(--gold)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}.piece{position:absolute;top:-15px;width:8px;height:13px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(760deg);opacity:.2}}
+@media(max-width:700px){nav{padding:20px 5%}nav a{margin-left:10px;font-size:9px}.memories{grid-template-columns:1fr}.memory{min-height:170px}section{padding:75px 6%}.hero:after{width:88vw;height:88vw}.subtitle{font-size:16px}}
+</style>
+</head>
+<body>
+<div id="confetti"></div>
+<nav><div class="brand">A little birthday magic</div><div><a href="#memories">Memories</a><a href="#letter">A note for you</a></div></nav>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">March 23 · Your eighteenth chapter begins</div>
+    <h1>Happy 18th Birthday,<span>Kanha Jeevesh.</span></h1>
+    <p class="subtitle">To my built-in best friend, lifelong partner in crime, and the legend stepping into 18. Today, March 23, is all yours.</p>
+    <button class="btn" onclick="celebrate()">Let the celebrations begin</button>
+  </div>
+  <div class="scroll">A little surprise awaits ↓</div>
+</header>
+<section id="cake">
+  <div class="section-top"><div class="eyebrow">Make a wish</div><h2>Chapter 18. More memories.</h2><p>Tap the candle to blow it out and make a wish.</p></div>
+  <div class="cake-wrap"><div class="cake" role="button" tabindex="0" aria-label="Blow out the candle" onclick="blow()" onkeydown="if(event.key==='Enter'||event.key===' '){blow()}"><div class="candle"><div class="flame" id="flame"></div></div><div class="icing"></div><div class="layer"></div><div class="plate"></div></div><div class="hint" id="cakeHint">Tap the candle ✦</div></div>
+</section>
+<section id="memories">
+  <div class="section-top"><div class="eyebrow">The greatest hits</div><h2>Us, in a nutshell.</h2><p>A few things that make having you as a brother pretty great.</p></div>
+  <div class="memories">
+    <article class="memory"><div class="num">01 / THE CHAOS</div><div><h3>Our ridiculous moments</h3><p>All the jokes that make absolutely no sense to anyone else. And that's exactly why they're the best.</p></div></article>
+    <article class="memory"><div class="num">02 / THE TEAM</div><div><h3>Always in my corner</h3><p>Through every plot twist, random adventure, and questionable decision — we're family, always.</p></div></article>
+    <article class="memory"><div class="num">03 / THE LEGEND</div><div><h3>More stories to come</h3><p>Here's to more laughs, late-night conversations, unforgettable days, and memories we haven't made yet.</p></div></article>
+  </div>
+</section>
+<section id="letter">
+  <div class="section-top"><div class="eyebrow">A message from me to you</div><h2>Not just another birthday wish.</h2></div>
+  <div class="letter-box"><div class="eyebrow">Open when you're ready</div><p style="font-size:23px;line-height:1.5;margin:18px 0 25px">A tiny letter for my favourite brother.</p><button class="btn" id="letterBtn" onclick="openLetter()">Open your letter</button>
+  <div class="letter" id="letterText">Happy 18th birthday, Kanha Jeevesh! ❤️
+
+I might not say it all the time, but I'm genuinely lucky to have you as my brother. Thank you for being you — for the laughs, the memories, the support, and even the annoying bits (yes, those too).
+
+Welcome to 18! I hope this new chapter brings you big wins, new adventures, peaceful days, and a thousand reasons to smile.
+
+No matter how much we tease each other, you've always got me in your corner.
+
+Love you, idiot. Have the BEST 18th birthday on March 23.
+
+— Your favourite sibling ♡</div></div>
+</section>
+<footer>Made with <span>♥</span> and a little sibling mischief</footer>
+<script>
+let blown=false;
+function celebrate(){confetti();document.querySelector('#cake').scrollIntoView({behavior:'smooth'});}
+function blow(){if(blown)return;blown=true;document.getElementById('flame').style.display='none';document.getElementById('cakeHint').textContent='Wish made. Birthday magic activated ✦';confetti();}
+function openLetter(){document.getElementById('letterText').classList.add('show');document.getElementById('letterBtn').textContent='A message just for you ♡';document.getElementById('letterBtn').disabled=true;confetti();}
+function confetti(){const box=document.getElementById('confetti');const colors=['#e7c887','#a94361','#fff0d4','#8b526d','#d7a6a9'];for(let i=0;i<90;i++){const p=document.createElement('i');p.className='piece';p.style.left=Math.random()*100+'%';p.style.background=colors[Math.floor(Math.random()*colors.length)];p.style.animationDuration=(2+Math.random()*3)+'s';p.style.animationDelay=Math.random()*.7+'s';p.style.transform='rotate('+Math.random()*360+'deg)';box.appendChild(p);setTimeout(()=>p.remove(),6000);}}
+</script>
+</body>
+</html>
